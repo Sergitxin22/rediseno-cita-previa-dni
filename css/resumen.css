@@ -1,0 +1,223 @@
+.contenedor-resumen {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.estado-cita {
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 40px;
+    background: linear-gradient(135deg, var(--bg-blue-light) 0%, var(--bg-blue-lighter) 100%);
+    border-radius: 12px;
+    border: 2px solid var(--border-blue);
+}
+
+.icono-estado {
+    margin-bottom: 15px;
+}
+
+.icono-estado svg {
+    color: var(--success-green);
+    width: 48px;
+    height: 48px;
+}
+
+.estado-cita h2 {
+    color: var(--primary-blue);
+    margin: 0 0 10px 0;
+    font-size: 1.5rem;
+}
+
+.codigo-cita {
+    color: var(--text-gray-light);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.codigo-cita strong {
+    color: var(--primary-blue);
+    font-size: 1.2rem;
+}
+
+.seccion-resumen {
+    margin-bottom: 35px;
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 25px;
+}
+
+.seccion-resumen:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.seccion-resumen h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--primary-blue);
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.seccion-resumen h3 svg {
+    color: var(--primary-blue);
+}
+
+/* Tabla */
+.tabla-resumen {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabla-resumen td {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-lighter);
+    vertical-align: top;
+}
+
+.tabla-resumen td:first-child {
+    color: var(--text-gray-light);
+    font-weight: 500;
+    width: 35%;
+    padding-right: 20px;
+}
+
+.tabla-resumen td:last-child {
+    color: var(--text-gray);
+    font-weight: 400;
+}
+
+.tabla-resumen tr:last-child td {
+    border-bottom: none;
+}
+
+.tabla-resumen strong {
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+
+/* Botones */
+.botones-accion {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.botones-accion a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 140px;
+    justify-content: center;
+}
+
+#btn-modificar {
+    background-color: var(--neutral-light);
+    color: var(--text-gray);
+    border: 2px solid var(--border-light);
+}
+
+#btn-modificar:hover {
+    background-color: var(--border-light);
+    opacity: .9;
+    scale: .99;
+}
+
+#btn-confirmar {
+    background-color: var(--success-green);
+    color: var(--white);
+}
+
+#btn-confirmar:hover {
+    background-color: var(--success-green-dark);
+    opacity: .9;
+    scale: .99;
+}
+
+#btn-imprimir {
+    background-color: var(--primary-blue);
+    color: var(--white);
+}
+
+#btn-imprimir:hover {
+    background-color: var(--primary-blue-dark);
+    opacity: .9;
+    scale: .99;
+}
+
+@media (width <=768px) {
+    .botones-accion {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .botones-accion a {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .contenedor-resumen {
+        padding: 20px;
+    }
+
+    .estado-cita {
+        padding: 20px;
+    }
+
+    .tabla-resumen td:first-child {
+        width: 40%;
+        padding-right: 15px;
+    }
+
+    .seccion-resumen h3 {
+        font-size: 1.1rem;
+    }
+
+    .codigo-cita {
+        font-size: 1rem;
+    }
+
+    .codigo-cita strong {
+        font-size: 1.1rem;
+    }
+}
+
+@media (width <=480px) {
+    .tabla-resumen {
+        font-size: 14px;
+    }
+
+    .tabla-resumen td {
+        padding: 10px 0;
+    }
+
+    .tabla-resumen td:first-child {
+        width: 45%;
+        padding-right: 10px;
+    }
+
+    .estado-cita h2 {
+        font-size: 1.3rem;
+    }
+
+    .botones-accion a {
+        padding: 15px 20px;
+        font-size: 16px;
+    }
+}

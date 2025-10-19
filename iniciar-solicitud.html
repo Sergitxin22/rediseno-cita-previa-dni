@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rediseño de la web de cita previa DNI">
+
+    <title>DNI - Iniciar Solicitud</title>
+
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/headerfooter.css">
+    <link rel="stylesheet" href="./css/iniciar-solicitud.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <picture>
+                <source srcset="./images/logo-ministerio.avif" type="image/avif">
+                <source srcset="./images/logo-ministerio.webp" type="image/webp">
+                <img src="./images/logo-ministerio.png" alt="Logo ministerio del interior">
+            </picture>
+        </div>
+
+        <button id="menu-toggle"><img src="./images/menu.svg" alt="Logo menu"></button>
+
+        <nav id="nav-normal">
+            <ul>
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="https://www.citapreviadnie.es/citaPreviaDni/doc/43CITAPREVIAnivelinternet.pdf"
+                        target="_blank" rel="noopener noreferrer">Ayuda</a></li>
+                <li><a href="https://www.citapreviadnie.es/citaPreviaDni/avisoLegal.jsp" target="_blank"
+                        rel="noopener noreferrer">Aviso
+                        legal</a></li>
+                <li><a href="https://www.citapreviadnie.es/citaPreviaDni/accesibilidad.jsp" target="_blank"
+                        rel="noopener noreferrer">Accesibilidad</a></li>
+                <li><a href="https://www.dnielectronico.es/portaldnie/prf1_cons02.action?pag=ref_9030" target="_blank"
+                        rel="noopener noreferrer">Mapa Web</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="titulo">
+            <h1>Iniciar Solicitud</h1>
+            <p>Bienvenido al servicio de solicitud de cita previa para la obtención o renovación de su DNIe o Pasaporte.
+                Para iniciar el proceso, seleccione una de las siguientes opciones:</p>
+        </div>
+        <div id="opciones-identificacion">
+            <div class="opcion-identificacion">
+                <h2>Con datos del DNI/NIE</h2>
+                <p>Acceda utilizando los datos de su Documento Nacional de Identidad o Número de Identificación de
+                    Extranjero.</p>
+                <a href="./seleccionar-cita.html">
+                    <span>
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                            <path stroke="none" d="M0 0h24v24H0z" />
+                            <path d="M7 12h3v4H7z" />
+                            <path d="M10 6H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1h-6" />
+                            <path
+                                d="M10 4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zM14 16h2M14 12h4" />
+                        </svg></span>
+                    <span>Continuar con DNI/NIE</span>
+                </a>
+            </div>
+            <div class="opcion-identificacion">
+                <h2>Con certificado electrónico</h2>
+                <p>Utilice su certificado electrónico o DNIe para un acceso más rápido y seguro.</p>
+                <a href="./seleccionar-cita.html">
+                    <span>
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                            <path stroke="none" d="M0 0h24v24H0z" />
+                            <path
+                                d="m16.555 3.843 3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1-4.069 0l-.301-.301-6.558 6.558a2 2 0 0 1-1.239.578L5.172 21H4a1 1 0 0 1-.993-.883L3 20v-1.172a2 2 0 0 1 .467-1.284l.119-.13L4 17h2v-2h2v-2l2.144-2.144-.301-.301a2.877 2.877 0 0 1 0-4.069l2.643-2.643a2.877 2.877 0 0 1 4.069 0zM15 9h.01" />
+                        </svg></span>
+                    <span>Continuar con Cl@ve</span>
+                </a>
+            </div>
+        </div>
+        <div class="info">
+            <h3>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="icon icon-tabler icons-tabler-outline icon-tabler-info-circle">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                    <path d="M12 9h.01" />
+                    <path d="M11 12h1v4h1" />
+                </svg>
+                Información Importante
+            </h3>
+            <div>
+                <p>Recuerde que para la expedición del DNIe es imprescindible la presencia física de la persona a quien
+                    se haya de expedir. La cita es personal e intransferible.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div id="content">
+            <div id="logo-footer">
+                <!-- <img src="./images/logo-polia-nacional.jpeg" alt="Logo Policía Nacional"> -->
+                <picture>
+                    <source srcset="./images/logo-polia-nacional.avif" type="image/avif">
+                    <source srcset="./images/logo-polia-nacional.webp" type="image/webp">
+                    <img src="./images/logo-polia-nacional.jpeg" alt="Logo Policía Nacional">
+                </picture>
+                <p>Gobierno de España</p>
+                <p>Ministerio del Interior</p>
+            </div>
+            <div class="enlaces-footer">
+                <h3>Enlaces de interés</h3>
+                <a href="https://www.policia.es/" target="_blank" rel="noopener noreferrer">Policía Nacional</a>
+                <a href="https://www.dnielectronico.es/PortalDNIe/" target="_blank" rel="noopener noreferrer">Portal del
+                    DNIe</a>
+                <a href="https://sede.policia.gob.es/" target="_blank" rel="noopener noreferrer">Sede Electrónica</a>
+                <a href="https://www.dnielectronico.es/portaldnie/prf1_cons02.action?pag=ref_9030" target="_blank"
+                    rel="noopener noreferrer">Localización de
+                    oficinas</a>
+            </div>
+            <div class="enlaces-footer">
+                <h3>Contacto y ayuda</h3>
+                <a href="https://www.citapreviadnie.es/citaPreviaDni/doc/43CITAPREVIAnivelinternet.pdf" target="_blank"
+                    rel="noopener noreferrer">Ayuda</a>
+                <a href="mailto:sac@dnielectronico.es?subject=Consulta%C2%A0Cita%C2%A0Previa%C2%A0DNI">Contacto</a>
+                <a href="https://www.citapreviadnie.es/citaPreviaDni/avisoLegal.jsp" target="_blank"
+                    rel="noopener noreferrer">Aviso
+                    Legal</a>
+                <a href="https://www.citapreviadnie.es/citaPreviaDni/accesibilidad.jsp" target="_blank"
+                    rel="noopener noreferrer">Accesibilidad</a>
+                <a href="https://www.dnielectronico.es/portaldnie/prf1_cons02.action?pag=ref_9030" target="_blank"
+                    rel="noopener noreferrer">Mapa Web</a>
+            </div>
+        </div>
+        <div id="copyright">
+            <p>&copy; 2025 - Dirección General de la Policía</p>
+        </div>
+    </footer>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

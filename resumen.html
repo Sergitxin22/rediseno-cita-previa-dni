@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rediseño de la web de cita previa DNI">
+
+    <title>DNI - Resumen de Cita</title>
+
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/headerfooter.css">
+    <link rel="stylesheet" href="./css/resumen.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <picture>
+                <source srcset="./images/logo-ministerio.avif" type="image/avif">
+                <source srcset="./images/logo-ministerio.webp" type="image/webp">
+                <img src="./images/logo-ministerio.png" alt="Logo ministerio del interior">
+            </picture>
+        </div>
+
+        <button id="menu-toggle"><img src="./images/menu.svg" alt="Logo menu"></button>
+
+        <nav id="nav-normal">
+            <ul>
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="https://www.citapreviadnie.es/citaPreviaDni/doc/43CITAPREVIAnivelinternet.pdf"
+                        target="_blank" rel="noopener noreferrer">Ayuda</a></li>
+                <li><a href="https://www.citapreviadnie.es/citaPreviaDni/avisoLegal.jsp" target="_blank"
+                        rel="noopener noreferrer">Aviso
+                        legal</a></li>
+                <li><a href="https://www.citapreviadnie.es/citaPreviaDni/accesibilidad.jsp" target="_blank"
+                        rel="noopener noreferrer">Accesibilidad</a></li>
+                <li><a href="https://www.dnielectronico.es/portaldnie/prf1_cons02.action?pag=ref_9030" target="_blank"
+                        rel="noopener noreferrer">Mapa Web</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="titulo">
+            <h1>Resumen de su Cita</h1>
+            <p>Revise los datos de su solicitud de cita previa. Asegúrese de que toda la información sea correcta antes
+                de confirmar.</p>
+        </div>
+
+        <div class="contenedor-resumen">
+            <div class="estado-cita">
+                <div class="icono-estado">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+                        <path d="M9 12l2 2l4 -4" />
+                    </svg>
+                </div>
+                <h2>Cita Pendiente de Confirmación</h2>
+                <p class="codigo-cita">Código de referencia: <strong>REF-2025-10-001234</strong></p>
+            </div>
+
+            <div class="seccion-resumen">
+                <h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+                        <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" />
+                        <path d="M9 9l1 0" />
+                        <path d="M9 13l6 0" />
+                        <path d="M9 17l6 0" />
+                    </svg>
+                    Tipo de Trámite
+                </h3>
+                <table class="tabla-resumen">
+                    <tr>
+                        <td>Trámite solicitado:</td>
+                        <td><strong>Expedición/Renovación DNI</strong></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="seccion-resumen">
+                <h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M7 12h3v4H7z" />
+                        <path d="M10 6H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1h-6" />
+                        <path
+                            d="M10 4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zM14 16h2M14 12h4" />
+                    </svg>
+                    Datos del DNI
+                </h3>
+                <table class="tabla-resumen">
+                    <tr>
+                        <td>Número de DNI:</td>
+                        <td><strong>12345678X</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Equipo de expedición:</td>
+                        <td><strong>ABC123</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Fecha de validez:</td>
+                        <td><strong>15/03/2030</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Número de soporte:</td>
+                        <td><strong>ABC123456789</strong></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="seccion-resumen">
+                <h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5" />
+                        <path d="M16 3v4" />
+                        <path d="M8 3v4" />
+                        <path d="M4 11h16" />
+                        <path d="M15 19l2 2l4 -4" />
+                    </svg>
+                    Datos de la Cita
+                </h3>
+                <table class="tabla-resumen">
+                    <tr>
+                        <td>Provincia:</td>
+                        <td><strong>Madrid</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Oficina:</td>
+                        <td><strong>Madrid - Centro</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Dirección:</td>
+                        <td><strong>C/ Gran Vía, 30, 28013 Madrid</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Fecha:</td>
+                        <td><strong>Lunes, 15 de Octubre de 2025</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Hora:</td>
+                        <td><strong>10:30</strong></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="seccion-resumen">
+                <h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M17 8v-3a1 1 0 0 0 -1 -1h-14a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h12a1 1 0 0 0 1 -1v-3" />
+                        <path d="M12 9l3 3l-3 3" />
+                        <path d="M9 12h8" />
+                    </svg>
+                    Documentación Necesaria
+                </h3>
+                <table class="tabla-resumen">
+                    <tr>
+                        <td>DNI actual:</td>
+                        <td><strong>Obligatorio</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Fotografía reciente:</td>
+                        <td><strong>Obligatorio (tamaño carnet)</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Justificante de pago:</td>
+                        <td><strong>Se abona en la oficina</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Código de confirmación:</td>
+                        <td><strong>REF-2025-10-001234</strong></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="botones-accion">
+                <a href="./seleccionar-cita.html" id="btn-modificar">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1" />
+                        <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415z" />
+                        <path d="M16 5l3 3" />
+                    </svg>
+                    Modificar Datos
+                </a>
+                <a href="./index.html" id="btn-confirmar">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+                        <path d="M9 12l2 2l4 -4" />
+                    </svg>
+                    Confirmar Cita
+                </a>
+                <a href="./index.html" id="btn-imprimir">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M17 17h2a2 2 0 0 0 2 -2v-4a2 2 0 0 0 -2 -2h-14a2 2 0 0 0 -2 2v4a2 2 0 0 0 2 2h2" />
+                        <path d="M17 9v-4a2 2 0 0 0 -2 -2h-6a2 2 0 0 0 -2 2v4" />
+                        <path d="M7 13m0 2a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2z" />
+                    </svg>
+                    Imprimir Resumen
+                </a>
+            </div>
+        </div>
+
+        <div class="info">
+            <h3>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                    <path d="M12 9h.01" />
+                    <path d="M11 12h1v4h1" />
+                </svg>
+                Información Importante
+            </h3>
+            <div>
+                <p><strong>Importante:</strong> Debe presentarse en la oficina <strong>15 minutos antes</strong> de la
+                    hora de su cita con toda la documentación necesaria.</p>
+                <p>Si no puede acudir a su cita, le rogamos que la anule con al menos <strong>24 horas de
+                        antelación</strong> para que otra persona pueda aprovecharla.</p>
+                <p>El <strong>código de confirmación</strong> es imprescindible para acceder a la oficina. Guárdelo o
+                    imprima este resumen.</p>
+                <p>Recuerde que las <strong>tasas se abonan en la oficina</strong> preferentemente con tarjeta de
+                    débito/crédito.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div id="content">
+            <div id="logo-footer">
+                <!-- <img src="./images/logo-polia-nacional.jpeg" alt="Logo Policía Nacional"> -->
+                <picture>
+                    <source srcset="./images/logo-polia-nacional.avif" type="image/avif">
+                    <source srcset="./images/logo-polia-nacional.webp" type="image/webp">
+                    <img src="./images/logo-polia-nacional.jpeg" alt="Logo Policía Nacional">
+                </picture>
+                <p>Gobierno de España</p>
+                <p>Ministerio del Interior</p>
+            </div>
+            <div class="enlaces-footer">
+                <h3>Enlaces de interés</h3>
+                <a href="https://www.policia.es/" target="_blank" rel="noopener noreferrer">Policía Nacional</a>
+                <a href="https://www.dnielectronico.es/PortalDNIe/" target="_blank" rel="noopener noreferrer">Portal del
+                    DNIe</a>
+                <a href="https://sede.policia.gob.es/" target="_blank" rel="noopener noreferrer">Sede Electrónica</a>
+                <a href="https://www.dnielectronico.es/portaldnie/prf1_cons02.action?pag=ref_9030" target="_blank"
+                    rel="noopener noreferrer">Localización de
+                    oficinas</a>
+            </div>
+            <div class="enlaces-footer">
+                <h3>Contacto y ayuda</h3>
+                <a href="https://www.citapreviadnie.es/citaPreviaDni/doc/43CITAPREVIAnivelinternet.pdf" target="_blank"
+                    rel="noopener noreferrer">Ayuda</a>
+                <a href="mailto:sac@dnielectronico.es?subject=Consulta%C2%A0Cita%C2%A0Previa%C2%A0DNI">Contacto</a>
+                <a href="https://www.citapreviadnie.es/citaPreviaDni/avisoLegal.jsp" target="_blank"
+                    rel="noopener noreferrer">Aviso
+                    Legal</a>
+                <a href="https://www.citapreviadnie.es/citaPreviaDni/accesibilidad.jsp" target="_blank"
+                    rel="noopener noreferrer">Accesibilidad</a>
+                <a href="https://www.dnielectronico.es/portaldnie/prf1_cons02.action?pag=ref_9030" target="_blank"
+                    rel="noopener noreferrer">Mapa Web</a>
+            </div>
+        </div>
+        <div id="copyright">
+            <p>&copy; 2025 - Dirección General de la Policía</p>
+        </div>
+    </footer>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

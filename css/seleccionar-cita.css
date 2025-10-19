@@ -1,0 +1,174 @@
+#formulario-cita {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.seccion-formulario {
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.seccion-formulario h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary-blue);
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border-light);
+}
+
+.campo-formulario {
+    margin-bottom: 20px;
+}
+
+.campos-fila {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.campos-fila .campo-formulario {
+    flex: 1;
+    min-width: 200px;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text-gray);
+}
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid var(--border-light);
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.campo-formulario textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.campo-formulario input[type="checkbox"],
+.campo-formulario input[type="radio"] {
+    width: auto;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+.campo-formulario input:focus,
+.campo-formulario select:focus,
+.campo-formulario textarea:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(0, 51, 102, 0.1);
+}
+
+.campo-formulario input:invalid {
+    border-color: #ef4444;
+}
+
+.campo-formulario input::placeholder {
+    color: #9ca3af;
+}
+
+.opciones-radio {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.label-radio,
+.label-checkbox {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.botones-formulario {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.botones-formulario a,
+.botones-formulario button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 150px;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#btn-volver {
+    background-color: var(--border-light);
+    color: var(--text-gray);
+}
+
+#btn-volver:hover {
+    background-color: var(--neutral-dark);
+    opacity: .9;
+    scale: .99;
+}
+
+#btn-continuar {
+    background-color: var(--primary-blue);
+    color: var(--white);
+}
+
+#btn-continuar:hover {
+    background-color: var(--primary-blue-dark);
+    opacity: .9;
+    scale: .99;
+}
+
+@media (width <=768px) {
+    .campos-fila {
+        flex-direction: column;
+    }
+
+    .campos-fila .campo-formulario {
+        min-width: auto;
+    }
+
+    .botones-formulario {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .botones-formulario a,
+    .botones-formulario button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    #formulario-cita {
+        padding: 20px;
+    }
+}

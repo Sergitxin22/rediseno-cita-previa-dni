@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rediseño de la web de cita previa DNI">
+
+    <title>DNI - Seleccionar cita</title>
+
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/headerfooter.css">
+    <link rel="stylesheet" href="./css/seleccionar-cita.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <picture>
+                <source srcset="./images/logo-ministerio.avif" type="image/avif">
+                <source srcset="./images/logo-ministerio.webp" type="image/webp">
+                <img src="./images/logo-ministerio.png" alt="Logo ministerio del interior">
+            </picture>
+        </div>
+
+        <button id="menu-toggle"><img src="./images/menu.svg" alt="Logo menu"></button>
+
+        <nav id="nav-normal">
+            <ul>
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="https://www.citapreviadnie.es/citaPreviaDni/doc/43CITAPREVIAnivelinternet.pdf"
+                        target="_blank" rel="noopener noreferrer">Ayuda</a></li>
+                <li><a href="https://www.citapreviadnie.es/citaPreviaDni/avisoLegal.jsp" target="_blank"
+                        rel="noopener noreferrer">Aviso
+                        legal</a></li>
+                <li><a href="https://www.citapreviadnie.es/citaPreviaDni/accesibilidad.jsp" target="_blank"
+                        rel="noopener noreferrer">Accesibilidad</a></li>
+                <li><a href="https://www.dnielectronico.es/portaldnie/prf1_cons02.action?pag=ref_9030" target="_blank"
+                        rel="noopener noreferrer">Mapa Web</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="titulo">
+            <h1>Seleccionar Cita</h1>
+            <p>Complete el formulario con sus datos para proceder con la solicitud de cita previa para DNI y/o
+                Pasaporte.</p>
+        </div>
+
+        <form id="formulario-cita" action="./resumen.html" method="get">
+            <div class="seccion-formulario">
+                <h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+                        <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" />
+                        <path d="M9 9l1 0" />
+                        <path d="M9 13l6 0" />
+                        <path d="M9 17l6 0" />
+                    </svg>
+                    Tipo de Trámite
+                </h2>
+                <div class="campo-formulario">
+                    <label for="tipo-tramite">Seleccione el tipo de trámite:</label>
+                    <select id="tipo-tramite" name="tipo-tramite" required>
+                        <option value="">-- Seleccione una opción --</option>
+                        <option value="expedicion-dni">Expedición/Renovación DNI</option>
+                        <option value="expedicion-pasaporte">Expedición/Renovación Pasaporte</option>
+                        <option value="expedicion-ambos">Expedición DNI y Pasaporte</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="seccion-formulario">
+                <h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M7 12h3v4H7z" />
+                        <path d="M10 6H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1h-6" />
+                        <path
+                            d="M10 4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zM14 16h2M14 12h4" />
+                    </svg>
+                    Datos del DNI
+                </h2>
+                <div class="campos-fila">
+                    <div class="campo-formulario">
+                        <label for="numero-dni">Número de DNI:</label>
+                        <input type="text" id="numero-dni" name="numero-dni" placeholder="12345678X"
+                            pattern="[0-9]{8}[A-Za-z]" required>
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="equipo-expedicion">Equipo de expedición:</label>
+                        <input type="text" id="equipo-expedicion" name="equipo-expedicion" placeholder="ABC123"
+                            required>
+                    </div>
+                </div>
+                <div class="campos-fila">
+                    <div class="campo-formulario">
+                        <label for="fecha-validez">Fecha de validez:</label>
+                        <input type="date" id="fecha-validez" name="fecha-validez" required>
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="numero-soporte">Número de soporte:</label>
+                        <input type="text" id="numero-soporte" name="numero-soporte" placeholder="ABC123456789"
+                            required>
+                    </div>
+                </div>
+            </div>
+
+            <div class="seccion-formulario">
+                <h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5" />
+                        <path d="M16 3v4" />
+                        <path d="M8 3v4" />
+                        <path d="M4 11h16" />
+                        <path d="M15 19l2 2l4 -4" />
+                    </svg>
+                    Datos de la Cita
+                </h2>
+                <div class="campos-fila">
+                    <div class="campo-formulario">
+                        <label for="provincia">Provincia:</label>
+                        <select id="provincia" name="provincia" required>
+                            <option value="">-- Seleccione una provincia --</option>
+                            <option value="madrid">Madrid</option>
+                            <option value="barcelona">Barcelona</option>
+                            <option value="valencia">Valencia</option>
+                            <option value="sevilla">Sevilla</option>
+                            <option value="bilbao">Bilbao</option>
+                            <option value="malaga">Málaga</option>
+                            <option value="murcia">Murcia</option>
+                            <option value="las-palmas">Las Palmas</option>
+                            <option value="valladolid">Valladolid</option>
+                            <option value="cordoba">Córdoba</option>
+                        </select>
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="oficina">Oficina:</label>
+                        <select id="oficina" name="oficina" required>
+                            <option value="">-- Seleccione una oficina --</option>
+                            <option value="bilbao-centro">Bilbao - Centro</option>
+                            <option value="bilbao-getxo">Getxo</option>
+                            <option value="bilbao-barakaldo">Barakaldo</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="campos-fila">
+                    <div class="campo-formulario">
+                        <label for="fecha-cita">Día de la cita:</label>
+                        <input type="date" id="fecha-cita" name="fecha-cita" required>
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="hora-cita">Hora de la cita:</label>
+                        <select id="hora-cita" name="hora-cita" required>
+                            <option value="">-- Seleccione una hora --</option>
+                            <option value="09:00">09:00</option>
+                            <option value="09:30">09:30</option>
+                            <option value="10:00">10:00</option>
+                            <option value="10:30">10:30</option>
+                            <option value="11:00">11:00</option>
+                            <option value="11:30">11:30</option>
+                            <option value="12:00">12:00</option>
+                            <option value="12:30">12:30</option>
+                            <option value="16:00">16:00</option>
+                            <option value="16:30">16:30</option>
+                            <option value="17:00">17:00</option>
+                            <option value="17:30">17:30</option>
+                            <option value="18:00">18:00</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="seccion-formulario">
+                <h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+                        <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                    </svg>
+                    Datos de Contacto
+                </h2>
+                <div class="campos-fila">
+                    <div class="campo-formulario">
+                        <label for="email">Email de contacto:</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="telefono">Teléfono de contacto:</label>
+                        <input type="number" id="telefono" name="telefono" placeholder="600123456" required>
+                    </div>
+                </div>
+                <div class="campo-formulario">
+                    <label for="observaciones">Observaciones adicionales:</label>
+                    <textarea id="observaciones" name="observaciones" rows="4"
+                        placeholder="Indique cualquier información adicional que considere relevante..."></textarea>
+                </div>
+                <div class="campo-formulario">
+                    <label>Motivo de renovación:</label>
+                    <div class="opciones-radio">
+                        <label class="label-radio">
+                            <input type="radio" name="motivo" value="caducidad" required>
+                            Caducidad del documento
+                        </label>
+                        <label class="label-radio">
+                            <input type="radio" name="motivo" value="perdida">
+                            Pérdida o sustracción
+                        </label>
+                        <label class="label-radio">
+                            <input type="radio" name="motivo" value="deterioro">
+                            Deterioro del documento
+                        </label>
+                        <label class="label-radio">
+                            <input type="radio" name="motivo" value="otros">
+                            Otros motivos
+                        </label>
+                    </div>
+                </div>
+                <div class="campo-formulario">
+                    <label class="label-checkbox">
+                        <input type="checkbox" id="acepto-terminos" name="acepto-terminos" required>
+                        Acepto los términos y condiciones y confirmo que los datos proporcionados son correctos
+                    </label>
+                </div>
+                <div class="campo-formulario">
+                    <label class="label-checkbox">
+                        <input type="checkbox" id="acepto-politica" name="acepto-politica">
+                        Deseo recibir comunicaciones sobre el estado de mi trámite
+                    </label>
+                </div>
+            </div>
+
+            <div class="botones-formulario">
+                <a href="./iniciar-solicitud.html" id="btn-volver">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M15 6l-6 6l6 6" />
+                    </svg>
+                    Volver
+                </a>
+                <button type="submit" id="btn-continuar">
+                    Solicitar Cita
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M9 6l6 6l-6 6" />
+                    </svg>
+                </button>
+            </div>
+        </form>
+
+        <div class="info">
+            <h3>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                    <path d="M12 9h.01" />
+                    <path d="M11 12h1v4h1" />
+                </svg>
+                Información Importante
+            </h3>
+            <div>
+                <p>Asegúrese de introducir correctamente todos los datos de su DNI actual. La información debe coincidir
+                    exactamente con la que aparece en su documento.</p>
+                <p>Una vez seleccionada la cita, recibirá un código de confirmación que deberá presentar el día de la
+                    cita junto con la documentación requerida.</p>
+                <p>Recuerde que la cita es personal e intransferible. Debe acudir puntualmente a la hora seleccionada.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div id="content">
+            <div id="logo-footer">
+                <!-- <img src="./images/logo-polia-nacional.jpeg" alt="Logo Policía Nacional"> -->
+                <picture>
+                    <source srcset="./images/logo-polia-nacional.avif" type="image/avif">
+                    <source srcset="./images/logo-polia-nacional.webp" type="image/webp">
+                    <img src="./images/logo-polia-nacional.jpeg" alt="Logo Policía Nacional">
+                </picture>
+                <p>Gobierno de España</p>
+                <p>Ministerio del Interior</p>
+            </div>
+            <div class="enlaces-footer">
+                <h3>Enlaces de interés</h3>
+                <a href="https://www.policia.es/" target="_blank" rel="noopener noreferrer">Policía Nacional</a>
+                <a href="https://www.dnielectronico.es/PortalDNIe/" target="_blank" rel="noopener noreferrer">Portal del
+                    DNIe</a>
+                <a href="https://sede.policia.gob.es/" target="_blank" rel="noopener noreferrer">Sede Electrónica</a>
+                <a href="https://www.dnielectronico.es/portaldnie/prf1_cons02.action?pag=ref_9030" target="_blank"
+                    rel="noopener noreferrer">Localización de
+                    oficinas</a>
+            </div>
+            <div class="enlaces-footer">
+                <h3>Contacto y ayuda</h3>
+                <a href="https://www.citapreviadnie.es/citaPreviaDni/doc/43CITAPREVIAnivelinternet.pdf" target="_blank"
+                    rel="noopener noreferrer">Ayuda</a>
+                <a href="mailto:sac@dnielectronico.es?subject=Consulta%C2%A0Cita%C2%A0Previa%C2%A0DNI">Contacto</a>
+                <a href="https://www.citapreviadnie.es/citaPreviaDni/avisoLegal.jsp" target="_blank"
+                    rel="noopener noreferrer">Aviso
+                    Legal</a>
+                <a href="https://www.citapreviadnie.es/citaPreviaDni/accesibilidad.jsp" target="_blank"
+                    rel="noopener noreferrer">Accesibilidad</a>
+                <a href="https://www.dnielectronico.es/portaldnie/prf1_cons02.action?pag=ref_9030" target="_blank"
+                    rel="noopener noreferrer">Mapa Web</a>
+            </div>
+        </div>
+        <div id="copyright">
+            <p>&copy; 2025 - Dirección General de la Policía</p>
+        </div>
+    </footer>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
